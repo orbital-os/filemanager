@@ -1,3 +1,3 @@
 [D-BUS Service]
 Name=org.orbital.FileOperations
-Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/dot-filemanager-daemon
+Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/orbital-filemanager-daemon

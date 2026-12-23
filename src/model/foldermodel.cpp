@@ -38,7 +38,7 @@ using orbital::i18n::trn;
 
 namespace fm {
 
-static constexpr char kCutSelection[] = "application/x-dot-cutselection";
+static constexpr char kCutSelection[] = "application/x-orbital-cutselection";
 
 static const std::vector<std::string> kArchiveMimeTypes = {
     "application/gzip",
@@ -1397,7 +1397,7 @@ void FolderModel::openInTerminal()
 
 void FolderModel::openChangeWallpaperDialog()
 {
-    launcher::startCommand({"dot-settings", "-m", "background"});
+    launcher::startCommand({"orbital-settings", "-m", "background"});
 }
 
 void FolderModel::openDeleteDialog()

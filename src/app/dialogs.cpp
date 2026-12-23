@@ -139,7 +139,7 @@ void Dialogs::removeApplication(const std::string& name, const std::string& pack
                     : format(tr("“{name}” could not be removed."), {{"name", name}});
             if (!reason.empty())
                 message += " " + reason;
-            notifications::show("dot-filemanager", "dialog-error", message, 8000);
+            notifications::show("orbital-filemanager", "dialog-error", message, 8000);
         }
         // Not inside the process's own callback.
         base::EventLoop::current()->post([this, raw] {
@@ -149,7 +149,7 @@ void Dialogs::removeApplication(const std::string& name, const std::string& pack
     if (raw->start(command.front(), {command.begin() + 1, command.end()}))
         m_removals.push_back(std::move(process));
     else
-        notifications::show("dot-filemanager", "dialog-error", format(tr("“{name}” could not be removed."), {{"name", name}}),
+        notifications::show("orbital-filemanager", "dialog-error", format(tr("“{name}” could not be removed."), {{"name", name}}),
                             8000);
 }
 

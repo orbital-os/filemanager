@@ -104,8 +104,8 @@ int main(int argc, char** argv)
     }
 
     ui::Application app(argc, argv);
-    app.setApplicationId("dot-filemanager");
-    i18n::setDomain("dot-filemanager");
+    app.setApplicationId("orbital-filemanager");
+    i18n::setDomain("orbital-filemanager");
     fm::Application application(app, daemon, dbusActivated);
 
     if (daemon) {

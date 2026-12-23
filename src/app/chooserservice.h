@@ -17,7 +17,7 @@ namespace fm {
 class ChooserWindow;
 class FileChooser;
 
-// org.orbital.FileChooser: xdg-desktop-portal-dot's file dialogs,
+// org.orbital.FileChooser: xdg-desktop-portal-orbital's file dialogs,
 // served by the session daemon. Open takes the request as a JSON object and
 // replies with the result once the dialog is answered or closed.
 class ChooserService

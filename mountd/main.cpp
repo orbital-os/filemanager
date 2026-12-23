@@ -33,10 +33,10 @@ static void requestQuit(int)
 int main()
 {
     Locale::setProcessLocale();
-    orbital::i18n::setDomain("dot-filemanager");
+    orbital::i18n::setDomain("orbital-filemanager");
     // One instance per user: a second one, started on a private bus by a test, would
     // take the first one's mounts for leftovers and detach them.
-    const std::string lockPath = paths::runtimeDirectory() + "/dot-mountd.lock";
+    const std::string lockPath = paths::runtimeDirectory() + "/orbital-mountd.lock";
     const int lock = ::open(lockPath.c_str(), O_RDWR | O_CREAT | O_CLOEXEC, 0600);
     if (lock < 0 || ::flock(lock, LOCK_EX | LOCK_NB) < 0)
         return 1;

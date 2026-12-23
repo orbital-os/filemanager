@@ -17,7 +17,7 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(ICU REQUIRED IMPORTED_TARGET icu-uc icu-i18n)
 
 # ---------------------------------------------------------------------------
-# dot-mountd: phones, servers and disk images mounted with FUSE, so their
+# orbital-mountd: phones, servers and disk images mounted with FUSE, so their
 # files are local paths to everything else.
 # ---------------------------------------------------------------------------
 pkg_check_modules(Fuse3 REQUIRED IMPORTED_TARGET fuse3)
@@ -63,17 +63,17 @@ target_link_libraries(mountd-core PUBLIC
     ${LZFSE_LIBRARY}
 )
 
-add_executable(dot-mountd mountd/main.cpp)
-target_link_libraries(dot-mountd PRIVATE mountd-core)
+add_executable(orbital-mountd mountd/main.cpp)
+target_link_libraries(orbital-mountd PRIVATE mountd-core)
 
 configure_file(mountd/org.orbital.Mounts1.service.in org.orbital.Mounts1.service @ONLY)
 
-install(TARGETS dot-mountd RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
+install(TARGETS orbital-mountd RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.Mounts1.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 
 # ---------------------------------------------------------------------------
-# dot-filemanager-daemon: file operations that outlive the windows,
+# orbital-filemanager-daemon: file operations that outlive the windows,
 # org.orbital.FileOperations.
 # ---------------------------------------------------------------------------
 find_path(LIBZIP_INCLUDE_DIR zip.h)
@@ -92,11 +92,11 @@ target_include_directories(fileoperations-core PUBLIC ${PROJECT_SOURCE_DIR} daem
 target_link_libraries(fileoperations-core PUBLIC Orbital::ToolkitBase Orbital::Files ${LIBZIP_LIBRARY}
                       PkgConfig::LibArchive)
 
-add_executable(dot-filemanager-daemon daemon/main.cpp)
-target_link_libraries(dot-filemanager-daemon PRIVATE fileoperations-core)
+add_executable(orbital-filemanager-daemon daemon/main.cpp)
+target_link_libraries(orbital-filemanager-daemon PRIVATE fileoperations-core)
 
 configure_file(daemon/org.orbital.FileOperations.service.in org.orbital.FileOperations.service @ONLY)
-install(TARGETS dot-filemanager-daemon RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
+install(TARGETS orbital-filemanager-daemon RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.FileOperations.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 
@@ -164,25 +164,25 @@ add_library(fm-ui STATIC
 )
 target_link_libraries(fm-ui PUBLIC fm-core PkgConfig::ICU)
 
-add_executable(dot-filemanager
+add_executable(orbital-filemanager
     src/app/application.cpp
     src/app/chooserservice.cpp
     src/app/dialogs.cpp
     src/app/main.cpp
     src/app/previewservice.cpp
 )
-target_link_libraries(dot-filemanager PRIVATE fm-ui)
-install(TARGETS dot-filemanager RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+target_link_libraries(orbital-filemanager PRIVATE fm-ui)
+install(TARGETS orbital-filemanager RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 configure_file(data/org.orbital.FileManager1.service.in org.orbital.FileManager1.service @ONLY)
 configure_file(data/org.orbital.FilePreview.service.in org.orbital.FilePreview.service @ONLY)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.FileManager1.service
               ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.FilePreview.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
-install(FILES data/60-dot-filemanager.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
+install(FILES data/60-orbital-filemanager.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
 
-dot_add_translations(dot-filemanager SOURCES src daemon mountd
-                          DESKTOP_FILES data/dot-filemanager.desktop)
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/dot-filemanager.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+dot_add_translations(orbital-filemanager SOURCES src daemon mountd
+                          DESKTOP_FILES data/orbital-filemanager.desktop)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/orbital-filemanager.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 
 if(BUILD_TESTING)
     add_subdirectory(tests)

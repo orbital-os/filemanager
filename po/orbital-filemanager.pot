@@ -1,7 +1,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: dot-filemanager\n"
+"Project-Id-Version: orbital-filemanager\n"
 "Report-Msgid-Bugs-To: https://github.com/dot-linux\n"
 "POT-Creation-Date: 2026-11-22 18:34+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -1126,7 +1126,7 @@ msgstr ""
 msgid "Empty"
 msgstr ""
 
-#: src/views/folderwindow.cpp data/dot-filemanager.desktop
+#: src/views/folderwindow.cpp data/orbital-filemanager.desktop
 msgid "Files"
 msgstr ""
 
@@ -1305,10 +1305,10 @@ msgstr ""
 msgid "Device operation failed"
 msgstr ""
 
-#: data/dot-filemanager.desktop
+#: data/orbital-filemanager.desktop
 msgid "File Manager"
 msgstr ""
 
-#: data/dot-filemanager.desktop
+#: data/orbital-filemanager.desktop
 msgid "Browse and manage your files"
 msgstr ""

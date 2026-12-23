@@ -215,7 +215,7 @@ void Application::openFiles(const std::vector<std::string>& paths)
                 if (status == "mounted")
                     openDiskImageWindow(value);
                 else
-                    notifications::show("dot-filemanager", "drive-removable-media", value, 5000);
+                    notifications::show("orbital-filemanager", "drive-removable-media", value, 5000);
             });
             continue;
         }

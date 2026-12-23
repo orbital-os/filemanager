@@ -450,7 +450,7 @@ TEST(FolderModelTest, ContextMenuActionsFollowTheSelection)
 static std::vector<std::string> cutUrls()
 {
     const auto types = ui::Clipboard::mimeTypes();
-    if (std::find(types.begin(), types.end(), "application/x-dot-cutselection") == types.end())
+    if (std::find(types.begin(), types.end(), "application/x-orbital-cutselection") == types.end())
         return {};
     std::vector<std::string> urls;
     ui::Clipboard::requestData("text/uri-list", [&](std::optional<std::string> data) {

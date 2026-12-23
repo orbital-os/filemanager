@@ -63,7 +63,7 @@ static std::string childOf(const std::string &folder, const std::string &name)
 // videos many gigabytes large.
 static int spoolFile()
 {
-    const std::string directory = orbital::base::paths::cacheHome() + "/dot-mountd";
+    const std::string directory = orbital::base::paths::cacheHome() + "/orbital-mountd";
     std::error_code error;
     std::filesystem::create_directories(directory, error);
     return ::open(directory.c_str(), O_TMPFILE | O_RDWR | O_CLOEXEC, 0600);

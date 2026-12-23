@@ -275,10 +275,10 @@ bool FuseMount::start(std::string *message)
         return false;
     }
 
-    std::string options = "fsname=" + optionValue(m_source) + ",subtype=dot-mountd";
+    std::string options = "fsname=" + optionValue(m_source) + ",subtype=orbital-mountd";
     if (m_backend->readOnly())
         options += ",ro";
-    const char *argv[] = {"dot-mountd", "-o", options.c_str()};
+    const char *argv[] = {"orbital-mountd", "-o", options.c_str()};
     struct fuse_args args = FUSE_ARGS_INIT(3, const_cast<char **>(argv));
 
     m_fuse = fuse_new(&args, operations(), sizeof(struct fuse_operations), this);

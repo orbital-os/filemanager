@@ -92,13 +92,13 @@ TEST(LauncherTrust, ALinkToAnInstalledEntryIsTrusted)
 }
 
 // A link in the Applications folder to an installed entry is the application of its package,
-// as dot-update tells it; anything else is a file like any other.
+// as orbital-update tells it; anything else is a file like any other.
 TEST(LauncherApplications, ALinkInTheApplicationsFolderIsItsPackage)
 {
     const auto folder = std::filesystem::temp_directory_path() / ("launcher-apps-" + std::to_string(::getpid()));
     const auto applications = folder / "Applications";
     std::filesystem::create_directories(applications);
-    const auto fake = folder / "dot-update";
+    const auto fake = folder / "orbital-update";
     {
         std::ofstream script(fake);
         script << "#!/bin/sh\n"
@@ -109,7 +109,7 @@ TEST(LauncherApplications, ALinkInTheApplicationsFolderIsItsPackage)
                   "esac\n";
     }
     std::filesystem::permissions(fake, std::filesystem::perms::owner_all);
-    ::setenv("DOT_UPDATE", fake.c_str(), 1);
+    ::setenv("ORBITAL_UPDATE", fake.c_str(), 1);
 
     const auto paint = applications / "org.example.Paint.desktop";
     const auto files = applications / "org.orbital.Files.desktop";
@@ -141,8 +141,8 @@ TEST(LauncherApplications, ALinkInTheApplicationsFolderIsItsPackage)
 
     EXPECT_EQ(fm::launcher::dotUpdateCommand({"store-remove", "paint"}, true),
               (std::vector<std::string>{fake.string(), "store-remove", "paint"}));
-    ::unsetenv("DOT_UPDATE");
+    ::unsetenv("ORBITAL_UPDATE");
     EXPECT_EQ(fm::launcher::dotUpdateCommand({"store-remove", "paint"}, true),
-              (std::vector<std::string>{"pkexec", "/usr/bin/dot-update", "store-remove", "paint"}));
+              (std::vector<std::string>{"pkexec", "/usr/bin/orbital-update", "store-remove", "paint"}));
     std::filesystem::remove_all(folder);
 }

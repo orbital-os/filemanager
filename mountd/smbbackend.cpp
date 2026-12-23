@@ -462,7 +462,7 @@ int SmbBackend::rename(const std::string &from, const std::string &to, unsigned 
         } else {
             // The file replaced waits aside until the rename lands: a server that refuses
             // the rename after allowing the delete would otherwise lose it.
-            const std::string aside = urlFor(to.substr(0, to.rfind('/') + 1) + ".dot-replaced-"
+            const std::string aside = urlFor(to.substr(0, to.rfind('/') + 1) + ".orbital-replaced-"
                                              + hexUuid());
             if (renameUrl(m_context, target.c_str(), m_context, aside.c_str()) != 0)
                 return -(errno ? errno : EIO);

@@ -72,7 +72,7 @@ private:
 
     std::vector<std::pair<std::unique_ptr<FramelessDialog>, ui::Window*>> m_dialogs;
     std::vector<Confirm> m_confirms;
-    // dot-update store-remove, running.
+    // orbital-update store-remove, running.
     std::vector<std::unique_ptr<base::Process>> m_removals;
     base::Subscription m_taskAdded;
     base::Subscription m_languageChanged;

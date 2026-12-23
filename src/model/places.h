@@ -22,7 +22,7 @@ namespace fm {
 
 // PlacesModel: the sidebar's rows. Favourites (kept in filemanager.conf
 // [Sidebar] favorites), the trash, removable disks under Locations, internal
-// ones under Internal Drives, and the phones and servers dot-mountd
+// ones under Internal Drives, and the phones and servers orbital-mountd
 // serves, under Locations and Network.
 class PlacesModel
 {

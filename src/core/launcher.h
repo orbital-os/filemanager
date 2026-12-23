@@ -41,7 +41,7 @@ bool canGetBundleRunner();
 bool isTrusted(const std::string& path);
 
 // An application in the Applications folder: a link there to an installed application's
-// entry, as the store makes them (ADR 0010). dot-update tells its package and whether the
+// entry, as the store makes them (ADR 0010). orbital-update tells its package and whether the
 // store may remove it; Dot's own applications stay.
 struct InstalledApplication
 {
@@ -50,11 +50,11 @@ struct InstalledApplication
     std::string name;
     bool fromStore = false;
 };
-// Nothing for any other file, or when dot-update cannot tell. DOT_UPDATE replaces
-// dot-update in the tests.
+// Nothing for any other file, or when orbital-update cannot tell. ORBITAL_UPDATE replaces
+// orbital-update in the tests.
 std::optional<InstalledApplication> applicationOfLink(const std::string& path,
                                                       const std::string& applicationsFolder = "/Applications");
-// What runs dot-update, and its arguments: pkexec for a command that needs root.
+// What runs orbital-update, and its arguments: pkexec for a command that needs root.
 std::vector<std::string> dotUpdateCommand(const std::vector<std::string>& arguments, bool asRoot);
 // Makes the file executable for its owner and runs it, as the launch prompt's Run does.
 bool trustAndLaunch(const std::string& path);

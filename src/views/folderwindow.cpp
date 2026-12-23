@@ -65,7 +65,7 @@ static constexpr double kNewTabButtonSize = 28;
 // From the track's end and from the window's edge to the button.
 static constexpr double kNewTabStartGap = 2;
 static constexpr double kNewTabEndMargin = 10;
-static constexpr const char* kTabMimeType = "application/x-dot-filemanager-tab";
+static constexpr const char* kTabMimeType = "application/x-orbital-filemanager-tab";
 
 // Where a search looks, home or the folder it started from.
 class SearchScopeBar : public ui::View

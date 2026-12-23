@@ -208,14 +208,14 @@ bool isTrusted(const std::string& path)
 std::vector<std::string> dotUpdateCommand(const std::vector<std::string>& arguments, bool asRoot)
 {
     std::vector<std::string> command;
-    const char* replaced = std::getenv("DOT_UPDATE");
+    const char* replaced = std::getenv("ORBITAL_UPDATE");
     if (replaced && *replaced) {
         command.push_back(replaced);
     } else {
-        // polkit allows /usr/bin/dot-update by its path.
+        // polkit allows /usr/bin/orbital-update by its path.
         if (asRoot)
             command.push_back("pkexec");
-        command.push_back("/usr/bin/dot-update");
+        command.push_back("/usr/bin/orbital-update");
     }
     command.insert(command.end(), arguments.begin(), arguments.end());
     return command;

@@ -16,7 +16,7 @@ using namespace orbital;
 int main()
 {
     base::Locale::setProcessLocale();
-    i18n::setDomain("dot-filemanager");
+    i18n::setDomain("orbital-filemanager");
     base::EventLoop loop;
     base::dbus::Connection *bus = base::dbus::Connection::session(&loop);
     if (!bus) {

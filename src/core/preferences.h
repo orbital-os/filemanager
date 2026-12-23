@@ -17,7 +17,7 @@ class Settings;
 
 namespace fm {
 
-// The browser's settings in ~/.config/dot/filemanager.conf, which this
+// The browser's settings in ~/.config/orbital/filemanager.conf, which this
 // process alone writes; every window shares one instance.
 class Preferences
 {

@@ -630,7 +630,7 @@ bool ArchiveJob::compress(std::string *error)
         return false;
     }
 
-    const std::string tempPath = temporaryPath(parentPath, "dot-archive");
+    const std::string tempPath = temporaryPath(parentPath, "orbital-archive");
     int openError = 0;
     zip_t *archive = zip_open(tempPath.c_str(), ZIP_CREATE | ZIP_TRUNCATE, &openError);
     if (!archive) {
@@ -790,7 +790,7 @@ bool ArchiveJob::extractEntryData(struct archive *reader, int fd, uint64_t total
 bool ArchiveJob::extractSingleFile(struct archive *reader, bool empty, const std::string &parentPath,
                                    uint64_t total, std::string *error)
 {
-    const std::string tempPath = temporaryPath(parentPath, "dot-extract");
+    const std::string tempPath = temporaryPath(parentPath, "orbital-extract");
     const int fd = ::open(tempPath.c_str(), O_WRONLY | O_CREAT | O_EXCL | O_CLOEXEC, 0666);
     if (fd < 0) {
         *error = format(tr("Could not create {path}: {error}"),
@@ -882,7 +882,7 @@ bool ArchiveJob::extractVolumes(const std::vector<std::string> &volumes, std::st
         return extractSingleFile(reader.get(), status == ARCHIVE_EOF, parentPath, total, error);
     }
 
-    const std::string tempPath = temporaryPath(parentPath, "dot-extract");
+    const std::string tempPath = temporaryPath(parentPath, "orbital-extract");
     if (!makePath(tempPath)) {
         *error = tr("Could not create a temporary extraction folder");
         return false;
