@@ -39,7 +39,7 @@
 #include <string>
 #include <vector>
 
-using namespace dot;
+using namespace orbital;
 
 class Host : public fm::FileManagerHost
 {

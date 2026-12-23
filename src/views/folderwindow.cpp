@@ -45,8 +45,8 @@
 namespace fm {
 
 using ui::rounding::centeredStart;
-using dot::i18n::format;
-using dot::i18n::tr;
+using orbital::i18n::format;
+using orbital::i18n::tr;
 
 static constexpr double kSmallSpacing = 6;
 static constexpr double kLargeSpacing = 12;

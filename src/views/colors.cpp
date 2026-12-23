@@ -7,7 +7,7 @@
 
 namespace fm {
 
-using namespace dot::ui;
+using namespace orbital::ui;
 
 void addFmColors(ColorMixer& mixer, const Theme& theme)
 {

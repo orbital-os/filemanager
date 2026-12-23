@@ -12,9 +12,9 @@
 
 #include <algorithm>
 
-using namespace dot;
+using namespace orbital;
 using base::dbus::ObjectPath;
-using dot::i18n::tr;
+using orbital::i18n::tr;
 
 static void later(std::chrono::milliseconds delay, std::function<void()> action)
 {

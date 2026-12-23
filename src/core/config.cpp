@@ -15,7 +15,7 @@ static std::string& overridden()
 
 std::string settingsFile()
 {
-    return overridden().empty() ? dot::base::paths::dotConfig("filemanager") : overridden();
+    return overridden().empty() ? orbital::base::paths::dotConfig("filemanager") : overridden();
 }
 
 void setSettingsFile(std::string path)

@@ -14,7 +14,7 @@
 #include <string>
 #include <vector>
 
-namespace dot::ui {
+namespace orbital::ui {
 struct KeyEvent;
 class Menu;
 class TrustedConnection;

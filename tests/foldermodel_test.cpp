@@ -27,7 +27,7 @@
 #include <filesystem>
 #include <map>
 
-using namespace dot;
+using namespace orbital;
 using fm::FolderModel;
 using fmtest::runUntil;
 using fmtest::TemporaryDir;

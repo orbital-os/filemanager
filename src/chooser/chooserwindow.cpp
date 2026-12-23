@@ -37,8 +37,8 @@
 namespace fm {
 
 using ui::rounding::centeredStart;
-using dot::i18n::format;
-using dot::i18n::tr;
+using orbital::i18n::format;
+using orbital::i18n::tr;
 
 static constexpr double kWidth = 860;
 static constexpr double kHeight = 520;

@@ -8,7 +8,7 @@
 
 #include <map>
 
-using namespace dot::base;
+using namespace orbital::base;
 
 static const char s_service[] = "org.freedesktop.secrets";
 static const char s_servicePath[] = "/org/freedesktop/secrets";

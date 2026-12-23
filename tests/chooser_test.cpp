@@ -14,7 +14,7 @@
 
 #include <filesystem>
 
-using namespace dot;
+using namespace orbital;
 using base::json::Value;
 using fm::FileChooser;
 using fmtest::runUntil;

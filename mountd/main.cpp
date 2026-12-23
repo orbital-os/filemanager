@@ -20,7 +20,7 @@
 #include <sys/file.h>
 #include <unistd.h>
 
-using namespace dot::base;
+using namespace orbital::base;
 
 static int s_quitFd = -1;
 
@@ -33,7 +33,7 @@ static void requestQuit(int)
 int main()
 {
     Locale::setProcessLocale();
-    dot::i18n::setDomain("dot-filemanager");
+    orbital::i18n::setDomain("dot-filemanager");
     // One instance per user: a second one, started on a private bus by a test, would
     // take the first one's mounts for leftovers and detach them.
     const std::string lockPath = paths::runtimeDirectory() + "/dot-mountd.lock";

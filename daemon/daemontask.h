@@ -11,7 +11,7 @@
 #include <string>
 #include <vector>
 
-namespace dot::files {
+namespace orbital::files {
 class Task;
 struct TaskRequest;
 }
@@ -23,9 +23,9 @@ class ArchiveJob;
 class DaemonTask
 {
 public:
-    DaemonTask(dot::base::dbus::Connection *bus, std::string objectPath, dot::files::Task *task);
+    DaemonTask(orbital::base::dbus::Connection *bus, std::string objectPath, orbital::files::Task *task);
     // operation 0 compresses, 1 extracts.
-    DaemonTask(dot::base::dbus::Connection *bus, std::string objectPath, int operation,
+    DaemonTask(orbital::base::dbus::Connection *bus, std::string objectPath, int operation,
                std::vector<std::string> sources, std::string outputPath);
     ~DaemonTask();
 
@@ -51,23 +51,23 @@ public:
 
     void cancel();
 
-    dot::base::Signal<> finished;
+    orbital::base::Signal<> finished;
 
 private:
     void initialize();
     void addMembers();
-    void changed(const dot::base::dbus::VariantMap &update);
+    void changed(const orbital::base::dbus::VariantMap &update);
     void passwordSettled();
-    dot::base::dbus::VariantMap snapshot();
+    orbital::base::dbus::VariantMap snapshot();
 
     std::string m_objectPath;
-    dot::files::Task *m_task = nullptr;
+    orbital::files::Task *m_task = nullptr;
     std::unique_ptr<ArchiveJob> m_archive;
-    dot::base::dbus::Object m_object;
-    dot::base::dbus::VariantMap m_snapshot;
+    orbital::base::dbus::Object m_object;
+    orbital::base::dbus::VariantMap m_snapshot;
     bool m_finished = false;
     bool m_outcomeRead = false;
     std::function<void()> m_outcomeReadCallback;
-    std::vector<dot::base::Subscription> m_subscriptions;
+    std::vector<orbital::base::Subscription> m_subscriptions;
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };

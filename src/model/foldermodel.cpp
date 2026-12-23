@@ -31,10 +31,10 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
-using dot::i18n::format;
-using dot::i18n::tr;
-using dot::i18n::trc;
-using dot::i18n::trn;
+using orbital::i18n::format;
+using orbital::i18n::tr;
+using orbital::i18n::trc;
+using orbital::i18n::trn;
 
 namespace fm {
 

@@ -17,7 +17,7 @@
 #include <filesystem>
 #include <set>
 
-using namespace dot;
+using namespace orbital;
 using fm::FolderModel;
 using fm::Positioner;
 using fmtest::runUntil;

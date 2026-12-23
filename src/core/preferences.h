@@ -11,7 +11,7 @@
 #include <string>
 #include <vector>
 
-namespace dot::base {
+namespace orbital::base {
 class Settings;
 }
 

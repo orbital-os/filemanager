@@ -23,9 +23,9 @@
 namespace fm {
 
 using ui::rounding::centeredStart;
-using dot::i18n::format;
-using dot::i18n::tr;
-using dot::i18n::trc;
+using orbital::i18n::format;
+using orbital::i18n::tr;
+using orbital::i18n::trc;
 
 // One recent server: a 32 px row, lit when the field holds it.
 class RecentServer : public ui::View

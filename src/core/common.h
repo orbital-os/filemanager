@@ -3,19 +3,19 @@
 
 #pragma once
 
-namespace dot::base {
+namespace orbital::base {
 }
 
-namespace dot::ui {
+namespace orbital::ui {
 }
 
-namespace dot::files {
+namespace orbital::files {
 }
 
 namespace fm {
 
-namespace base = ::dot::base;
-namespace ui = ::dot::ui;
-namespace files = ::dot::files;
+namespace base = ::orbital::base;
+namespace ui = ::orbital::ui;
+namespace files = ::orbital::files;
 
 } // namespace fm

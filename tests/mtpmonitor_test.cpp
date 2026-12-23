@@ -7,7 +7,7 @@
 
 #include <gtest/gtest.h>
 
-using namespace dot;
+using namespace orbital;
 
 TEST(MtpMonitorTest, DeviceBackWithinTheDelayStartsANewSession)
 {

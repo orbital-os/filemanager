@@ -15,7 +15,7 @@
 #include <optional>
 #include <vector>
 
-namespace dot::ui {
+namespace orbital::ui {
 class ImageView;
 class Window;
 }

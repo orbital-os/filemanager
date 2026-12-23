@@ -6,7 +6,7 @@
 #include "base/strings.h"
 #include "base/url.h"
 
-using namespace dot::base;
+using namespace orbital::base;
 
 RemoteUrl RemoteUrl::parse(std::string_view text)
 {

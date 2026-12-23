@@ -27,10 +27,10 @@ namespace fm {
 
 using base::dbus::Variant;
 using base::dbus::VariantMap;
-using dot::base::paths::UserDirectory;
-using dot::i18n::format;
-using dot::i18n::tr;
-using dot::i18n::trNoop;
+using orbital::base::paths::UserDirectory;
+using orbital::i18n::format;
+using orbital::i18n::tr;
+using orbital::i18n::trNoop;
 
 static constexpr const char* kFavorites = trNoop("Favorites");
 static constexpr const char* kLocations = trNoop("Locations");

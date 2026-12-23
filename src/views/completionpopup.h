@@ -12,7 +12,7 @@
 #include <memory>
 #include <string>
 
-namespace dot::ui {
+namespace orbital::ui {
 class TextField;
 class Window;
 }

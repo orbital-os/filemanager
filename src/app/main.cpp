@@ -16,7 +16,7 @@
 #include <cstdlib>
 #include <unistd.h>
 
-using namespace dot;
+using namespace orbital;
 
 enum class Request {
     Open,

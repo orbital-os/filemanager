@@ -11,11 +11,11 @@
 
 namespace fm::dates {
 
-using dot::base::DateTime;
-using dot::base::Locale;
-using dot::i18n::format;
-using dot::i18n::tr;
-using dot::i18n::trn;
+using orbital::base::DateTime;
+using orbital::base::Locale;
+using orbital::i18n::format;
+using orbital::i18n::tr;
+using orbital::i18n::trn;
 
 static int64_t nowMilliseconds()
 {
@@ -49,7 +49,7 @@ std::string friendlyTime(int64_t milliseconds)
     return shortDateTime(milliseconds);
 }
 
-static int64_t dayNumber(const dot::base::CalendarDate& date)
+static int64_t dayNumber(const orbital::base::CalendarDate& date)
 {
     // Days since 1970-01-01 for the proleptic Gregorian calendar.
     const int y = date.year - (date.month <= 2);

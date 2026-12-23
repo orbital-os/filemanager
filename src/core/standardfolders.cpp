@@ -11,9 +11,9 @@
 #include <sys/stat.h>
 #include <vector>
 
-using dot::base::paths::UserDirectory;
-using dot::i18n::tr;
-using dot::i18n::trNoop;
+using orbital::base::paths::UserDirectory;
+using orbital::i18n::tr;
+using orbital::i18n::trNoop;
 
 namespace fm {
 
@@ -30,7 +30,7 @@ struct StandardFolder
 static const std::map<std::string, StandardFolder>& standardFolders()
 {
     static const std::map<std::string, StandardFolder> folders = [] {
-        using dot::base::paths::userDirectory;
+        using orbital::base::paths::userDirectory;
         const std::vector<std::pair<std::string, StandardFolder>> list = {
             {homePath(), {trNoop("Home"), "folder-home"}},
             {userDirectory(UserDirectory::Desktop), {trNoop("Desktop"), "folder-desktop"}},
@@ -154,7 +154,7 @@ std::string parentPath(const std::string& path)
 
 std::string homePath()
 {
-    static const std::string home = cleanPath(dot::base::paths::home());
+    static const std::string home = cleanPath(orbital::base::paths::home());
     return home;
 }
 

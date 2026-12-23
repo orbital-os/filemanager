@@ -21,7 +21,7 @@
 #include <filesystem>
 #include <memory>
 
-using namespace dot;
+using namespace orbital;
 using fmtest::runUntil;
 
 extern ui::Application* s_app;

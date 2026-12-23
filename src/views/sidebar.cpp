@@ -25,8 +25,8 @@
 #include <algorithm>
 #include <cmath>
 
-using dot::i18n::format;
-using dot::i18n::tr;
+using orbital::i18n::format;
+using orbital::i18n::tr;
 
 namespace fm {
 

@@ -14,7 +14,7 @@
 #include <optional>
 #include <string>
 
-namespace dot::ui {
+namespace orbital::ui {
 class Label;
 }
 

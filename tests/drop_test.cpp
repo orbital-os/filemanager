@@ -24,7 +24,7 @@
 #include <filesystem>
 #include <sys/stat.h>
 
-using namespace dot;
+using namespace orbital;
 using fmtest::runUntil;
 using fmtest::TemporaryDir;
 

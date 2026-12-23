@@ -16,7 +16,7 @@
 #include <string>
 #include <vector>
 
-namespace dot::ui {
+namespace orbital::ui {
 class AboutDialog;
 class HeaderButton;
 class Menu;

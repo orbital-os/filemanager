@@ -19,7 +19,7 @@
 #include <sys/stat.h>
 #include <thread>
 
-using namespace dot::base;
+using namespace orbital::base;
 using dbus::Variant;
 using dbus::VariantMap;
 using fmtest::noise;

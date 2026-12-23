@@ -11,7 +11,7 @@
 #include <cmath>
 #include <string>
 
-using dot::i18n::tr;
+using orbital::i18n::tr;
 
 namespace fm {
 

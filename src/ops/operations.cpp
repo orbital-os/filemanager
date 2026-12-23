@@ -14,7 +14,7 @@ namespace fm {
 
 using base::dbus::Variant;
 using base::dbus::VariantMap;
-using dot::i18n::tr;
+using orbital::i18n::tr;
 
 static constexpr char kService[] = "org.dot.FileOperations";
 static constexpr char kManagerPath[] = "/org/dot/FileOperations";

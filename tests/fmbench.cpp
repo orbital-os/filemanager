@@ -15,7 +15,7 @@
 #include <ctime>
 #include <sys/resource.h>
 
-using namespace dot;
+using namespace orbital;
 
 static double cpuMs()
 {

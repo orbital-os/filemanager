@@ -13,11 +13,11 @@
 #include <string>
 #include <vector>
 
-namespace dot::base {
+namespace orbital::base {
 class Process;
 }
 
-namespace dot::ui {
+namespace orbital::ui {
 class ConfirmDialog;
 class Window;
 }

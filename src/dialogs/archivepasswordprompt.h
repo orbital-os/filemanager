@@ -10,7 +10,7 @@
 #include <cstdint>
 #include <memory>
 
-namespace dot::ui {
+namespace orbital::ui {
 class Window;
 }
 

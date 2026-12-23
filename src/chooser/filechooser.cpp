@@ -14,8 +14,8 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
-using dot::i18n::tr;
-using dot::i18n::trn;
+using orbital::i18n::tr;
+using orbital::i18n::trn;
 
 namespace fm {
 

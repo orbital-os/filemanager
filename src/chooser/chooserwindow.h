@@ -12,7 +12,7 @@
 #include <string>
 #include <vector>
 
-namespace dot::ui {
+namespace orbital::ui {
 class ConfirmDialog;
 class DialogWindow;
 class Window;

@@ -7,7 +7,7 @@
 
 #include "ui/cell_layout.h"
 
-namespace dot::ui {
+namespace orbital::ui {
 class HeaderButton;
 class ProgressBar;
 }

@@ -24,9 +24,9 @@
 #include <filesystem>
 #include <sys/stat.h>
 
-using dot::i18n::format;
-using dot::i18n::tr;
-using dot::i18n::trn;
+using orbital::i18n::format;
+using orbital::i18n::tr;
+using orbital::i18n::trn;
 
 namespace fm {
 

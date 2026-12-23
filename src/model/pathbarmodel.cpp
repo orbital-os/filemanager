@@ -15,7 +15,7 @@
 #include <dirent.h>
 #include <sys/stat.h>
 
-using dot::i18n::tr;
+using orbital::i18n::tr;
 
 namespace fm {
 

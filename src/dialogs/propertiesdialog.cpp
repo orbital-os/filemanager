@@ -16,9 +16,9 @@
 #include <dirent.h>
 #include <sys/stat.h>
 
-using dot::i18n::tr;
-using dot::i18n::trn;
-using dot::i18n::trNoop;
+using orbital::i18n::tr;
+using orbital::i18n::trn;
+using orbital::i18n::trNoop;
 
 namespace fm {
 

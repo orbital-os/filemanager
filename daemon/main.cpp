@@ -11,7 +11,7 @@
 
 #include <cstdio>
 
-using namespace dot;
+using namespace orbital;
 
 int main()
 {

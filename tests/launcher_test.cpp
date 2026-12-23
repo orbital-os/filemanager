@@ -16,7 +16,7 @@
 #include <sys/socket.h>
 #include <unistd.h>
 
-using namespace dot;
+using namespace orbital;
 
 static std::string target(const std::string& link)
 {

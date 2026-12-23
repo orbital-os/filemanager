@@ -14,8 +14,8 @@
 #include <filesystem>
 #include <unistd.h>
 
-using dot::i18n::format;
-using dot::i18n::tr;
+using orbital::i18n::format;
+using orbital::i18n::tr;
 
 static FuseMount *current()
 {
@@ -262,7 +262,7 @@ FuseMount::~FuseMount()
 // Commas separate mount options, so the source shown in the mount table escapes them.
 static std::string optionValue(const std::string &value)
 {
-    using dot::base::strings::replaceAll;
+    using orbital::base::strings::replaceAll;
     return replaceAll(replaceAll(value, "\\", "\\\\"), ",", "\\,");
 }
 
@@ -312,7 +312,7 @@ bool FuseMount::stop(bool force, std::string *message)
         arguments.push_back("-z");
     arguments.push_back(m_mountPoint);
 
-    dot::base::Process fusermount;
+    orbital::base::Process fusermount;
     int exitCode = -1;
     fusermount.onFinished = [&exitCode](int code, bool crashed) {
         exitCode = crashed ? -1 : code;
@@ -320,7 +320,7 @@ bool FuseMount::stop(bool force, std::string *message)
     if (!fusermount.start("fusermount3", arguments) || !fusermount.waitForFinished(std::chrono::seconds(10))
         || exitCode != 0) {
         if (message)
-            *message = std::string(dot::base::strings::trimmed(fusermount.standardError()));
+            *message = std::string(orbital::base::strings::trimmed(fusermount.standardError()));
         return false;
     }
 

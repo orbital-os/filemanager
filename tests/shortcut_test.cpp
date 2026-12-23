@@ -24,7 +24,7 @@
 
 #include <filesystem>
 
-using namespace dot;
+using namespace orbital;
 using fmtest::runUntil;
 
 namespace {

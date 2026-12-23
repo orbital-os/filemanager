@@ -12,7 +12,7 @@
 namespace fm {
 
 using base::dbus::VariantMap;
-using dot::i18n::tr;
+using orbital::i18n::tr;
 
 // Connecting asks the server and maybe the keyring; a slow server answers late.
 static constexpr std::chrono::seconds kMountTimeout(120);

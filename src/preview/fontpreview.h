@@ -8,7 +8,7 @@
 #include <string>
 #include <vector>
 
-namespace dot::ui {
+namespace orbital::ui {
 struct FontFace;
 }
 
