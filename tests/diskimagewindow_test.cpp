@@ -220,9 +220,9 @@ TEST(DiskImageWindowTest, OpeningAnImageAsksForItsVolumesWindow)
     ASSERT_TRUE(writeFile(folder.filePath("Ghostty.dmg")));
 
     std::unique_ptr<Connection> service = Connection::open(Connection::Bus::Session, &loop);
-    ASSERT_TRUE(service && service->requestName("org.dot.Mounts1"));
+    ASSERT_TRUE(service && service->requestName("org.orbital.Mounts1"));
     std::vector<std::string> mounted;
-    base::dbus::Object mounts(service.get(), "/org/dot/Mounts1", "org.dot.Mounts1");
+    base::dbus::Object mounts(service.get(), "/org/orbital/Mounts1", "org.orbital.Mounts1");
     mounts.addMethod("Mount", "sa{sv}", "sa{sv}", [&](MethodCall& call) {
         std::string location;
         VariantMap options;

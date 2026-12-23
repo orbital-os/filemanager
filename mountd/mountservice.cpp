@@ -117,7 +117,7 @@ static bool optionBool(const dbus::VariantMap &options, const std::string &key)
 
 MountService::MountService(dbus::Connection *bus)
     : m_bus(bus)
-    , m_object(bus, "/org/dot/Mounts1", "org.dot.Mounts1")
+    , m_object(bus, "/org/orbital/Mounts1", "org.orbital.Mounts1")
     , m_root(paths::runtimeDirectory() + "/mounts")
 {
     // Mounts a crashed run left behind answer nothing; detach them.
@@ -457,7 +457,7 @@ void MountService::unmount(dbus::MethodCall &call)
 
     std::string message;
     if (!entry->mount->stop(false, &message)) {
-        call.replyError("org.dot.Mounts1.Error.Busy", message);
+        call.replyError("org.orbital.Mounts1.Error.Busy", message);
         return;
     }
     call.reply();

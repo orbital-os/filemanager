@@ -1362,8 +1362,8 @@ void FolderModel::setWallpaperSelected()
     if (!file->isLocalFile())
         return;
 
-    base::dbus::Proxy appearance(base::dbus::Connection::session(), "org.dot.Services",
-                                 "/org/dot/Services/Appearance", "org.dot.Services.Appearance");
+    base::dbus::Proxy appearance(base::dbus::Connection::session(), "org.orbital.Services",
+                                 "/org/orbital/Services/Appearance", "org.orbital.Services.Appearance");
     appearance.send("setWallpaper", file->path);
 }
 

@@ -32,8 +32,8 @@ using orbital::i18n::tr;
 
 namespace fm {
 
-static constexpr const char* kDisplayService = "org.dot.DisplayConfig1";
-static constexpr const char* kDisplayPath = "/org/dot/DisplayConfig1";
+static constexpr const char* kDisplayService = "org.orbital.DisplayConfig1";
+static constexpr const char* kDisplayPath = "/org/orbital/DisplayConfig1";
 
 static std::string desktopPath()
 {

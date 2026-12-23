@@ -105,19 +105,19 @@ TEST(LauncherApplications, ALinkInTheApplicationsFolderIsItsPackage)
                   "[ \"$1\" = owner ] || exit 2\n"
                   "case $2 in\n"
                   "  */org.example.Paint.desktop) printf 'installed\\tpaint\\t1.0-1\\tstore\\n' ;;\n"
-                  "  */org.dot.Files.desktop) printf 'installed\\tdot-filemanager\\t1.0-1\\tsystem\\n' ;;\n"
+                  "  */org.orbital.Files.desktop) printf 'installed\\tdot-filemanager\\t1.0-1\\tsystem\\n' ;;\n"
                   "esac\n";
     }
     std::filesystem::permissions(fake, std::filesystem::perms::owner_all);
     ::setenv("DOT_UPDATE", fake.c_str(), 1);
 
     const auto paint = applications / "org.example.Paint.desktop";
-    const auto files = applications / "org.dot.Files.desktop";
+    const auto files = applications / "org.orbital.Files.desktop";
     const auto unknown = applications / "org.example.Unknown.desktop";
     const auto elsewhere = applications / "elsewhere.desktop";
     const auto own = applications / "own.desktop";
     std::filesystem::create_symlink("/usr/share/applications/org.example.Paint.desktop", paint);
-    std::filesystem::create_symlink("/usr/share/applications/org.dot.Files.desktop", files);
+    std::filesystem::create_symlink("/usr/share/applications/org.orbital.Files.desktop", files);
     std::filesystem::create_symlink("/usr/share/applications/org.example.Unknown.desktop", unknown);
     std::filesystem::create_symlink("/opt/elsewhere.desktop", elsewhere);
     std::ofstream(own) << "[Desktop Entry]\n";

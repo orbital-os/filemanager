@@ -26,8 +26,8 @@ int main()
 
     base::SessionLanguage language(bus);
     FileOperationsService service(bus);
-    if (!service.publish() || !bus->requestName("org.dot.FileOperations")) {
-        std::fprintf(stderr, "Cannot own org.dot.FileOperations.\n");
+    if (!service.publish() || !bus->requestName("org.orbital.FileOperations")) {
+        std::fprintf(stderr, "Cannot own org.orbital.FileOperations.\n");
         return 1;
     }
 

@@ -16,10 +16,10 @@ using base::dbus::Variant;
 using base::dbus::VariantMap;
 using orbital::i18n::tr;
 
-static constexpr char kService[] = "org.dot.FileOperations";
-static constexpr char kManagerPath[] = "/org/dot/FileOperations";
-static constexpr char kManagerInterface[] = "org.dot.FileOperations.Manager1";
-static constexpr char kTaskInterface[] = "org.dot.FileOperations.Task1";
+static constexpr char kService[] = "org.orbital.FileOperations";
+static constexpr char kManagerPath[] = "/org/orbital/FileOperations";
+static constexpr char kManagerInterface[] = "org.orbital.FileOperations.Manager1";
+static constexpr char kTaskInterface[] = "org.orbital.FileOperations.Task1";
 
 template<typename T>
 static T value(const VariantMap& map, const std::string& key, T fallback = T())

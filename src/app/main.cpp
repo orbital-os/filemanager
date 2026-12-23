@@ -42,13 +42,13 @@ static bool forward(base::dbus::Connection& bus, Request request, const std::vec
 {
     // Not activatable: a D-Bus started file manager would also open its cwd.
     base::dbus::Proxy daemon(&bus, "org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus");
-    const base::dbus::Reply owned = daemon.call("NameHasOwner", std::string("org.dot.FileManager"));
+    const base::dbus::Reply owned = daemon.call("NameHasOwner", std::string("org.orbital.FileManager"));
     bool hasOwner = false;
     if (owned.isError() || !owned.read(hasOwner) || !hasOwner)
         return false;
 
     base::dbus::Message call =
-            bus.newMethodCall("org.dot.FileManager", "/FileManager", "org.dot.FileManager",
+            bus.newMethodCall("org.orbital.FileManager", "/FileManager", "org.orbital.FileManager",
                               request == Request::EmptyTrash    ? "emptyTrash"
                               : request == Request::MoveToTrash ? "moveToTrash"
                                                                 : "openFiles");

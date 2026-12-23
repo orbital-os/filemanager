@@ -18,7 +18,7 @@ class Task;
 
 class DaemonTask;
 
-// org.dot.FileOperations.Manager1 at /org/dot/FileOperations: runs
+// org.orbital.FileOperations.Manager1 at /org/orbital/FileOperations: runs
 // the file manager's operations so they outlive its windows, with one undo
 // history for every client.
 class FileOperationsService

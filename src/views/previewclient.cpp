@@ -19,8 +19,8 @@ using orbital::i18n::tr;
 
 namespace fm {
 
-static constexpr const char* kService = "org.dot.FilePreview";
-static constexpr const char* kPath = "/org/dot/FilePreview";
+static constexpr const char* kService = "org.orbital.FilePreview";
+static constexpr const char* kPath = "/org/orbital/FilePreview";
 
 PreviewClient::PreviewClient(base::dbus::Connection* bus)
     : m_id(base::Uuid::generate().toString())

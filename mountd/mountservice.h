@@ -17,7 +17,7 @@
 
 class MtpMonitor;
 
-// org.dot.Mounts1 at /org/dot/Mounts1.
+// org.orbital.Mounts1 at /org/orbital/Mounts1.
 class MountService
 {
 public:

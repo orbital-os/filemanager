@@ -51,7 +51,7 @@ int main()
 
     SessionLanguage language(bus);
     MountService service(bus);
-    if (!service.publish() || !bus->requestName("org.dot.Mounts1"))
+    if (!service.publish() || !bus->requestName("org.orbital.Mounts1"))
         return 1;
 
     // The session's end detaches every mount, so none is left answering nothing.

@@ -24,8 +24,8 @@ MountsClient& MountsClient::instance()
 }
 
 MountsClient::MountsClient()
-    : m_proxy(base::dbus::Connection::session(), "org.dot.Mounts1", "/org/dot/Mounts1",
-              "org.dot.Mounts1")
+    : m_proxy(base::dbus::Connection::session(), "org.orbital.Mounts1", "/org/orbital/Mounts1",
+              "org.orbital.Mounts1")
 {
     if (!m_proxy.isValid())
         return;

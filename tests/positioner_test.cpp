@@ -297,8 +297,8 @@ TEST(PositionerTest, RenameKeepsTheCell)
     ASSERT_TRUE(daemon.start(FILEMANAGER_DAEMON));
     auto bus = base::dbus::Connection::open(base::dbus::Connection::Bus::Session, &s_app->loop());
     ASSERT_TRUE(bus);
-    const base::dbus::Proxy manager(bus.get(), "org.dot.FileOperations", "/org/dot/FileOperations",
-                                    "org.dot.FileOperations.Manager1");
+    const base::dbus::Proxy manager(bus.get(), "org.orbital.FileOperations", "/org/orbital/FileOperations",
+                                    "org.orbital.FileOperations.Manager1");
     ASSERT_TRUE(runUntil(s_app->loop(), [&] { return manager.call("CanUndo").value<bool>().has_value(); }));
 
     TemporaryDir directory;

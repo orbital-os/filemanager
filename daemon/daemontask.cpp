@@ -14,7 +14,7 @@ using namespace orbital;
 using base::dbus::Variant;
 using base::dbus::VariantMap;
 
-static constexpr char kInterface[] = "org.dot.FileOperations.Task1";
+static constexpr char kInterface[] = "org.orbital.FileOperations.Task1";
 
 static VariantMap progressMap(const files::TaskProgress &progress)
 {

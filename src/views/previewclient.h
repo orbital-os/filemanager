@@ -24,7 +24,7 @@ class FolderModel;
 class FolderView;
 
 // A file view's side of Quick Look, which the
-// org.dot.FilePreview service shows for the selection.
+// org.orbital.FilePreview service shows for the selection.
 class PreviewClient
 {
 public:

@@ -26,10 +26,10 @@ using fmtest::noise;
 using fmtest::splitFile;
 using fmtest::writeArchive;
 
-static constexpr char kService[] = "org.dot.FileOperations";
-static constexpr char kManagerPath[] = "/org/dot/FileOperations";
-static constexpr char kManager[] = "org.dot.FileOperations.Manager1";
-static constexpr char kTask[] = "org.dot.FileOperations.Task1";
+static constexpr char kService[] = "org.orbital.FileOperations";
+static constexpr char kManagerPath[] = "/org/orbital/FileOperations";
+static constexpr char kManager[] = "org.orbital.FileOperations.Manager1";
+static constexpr char kTask[] = "org.orbital.FileOperations.Task1";
 
 namespace {
 

@@ -66,15 +66,15 @@ target_link_libraries(mountd-core PUBLIC
 add_executable(dot-mountd mountd/main.cpp)
 target_link_libraries(dot-mountd PRIVATE mountd-core)
 
-configure_file(mountd/org.dot.Mounts1.service.in org.dot.Mounts1.service @ONLY)
+configure_file(mountd/org.orbital.Mounts1.service.in org.orbital.Mounts1.service @ONLY)
 
 install(TARGETS dot-mountd RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.dot.Mounts1.service
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.Mounts1.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 
 # ---------------------------------------------------------------------------
 # dot-filemanager-daemon: file operations that outlive the windows,
-# org.dot.FileOperations.
+# org.orbital.FileOperations.
 # ---------------------------------------------------------------------------
 find_path(LIBZIP_INCLUDE_DIR zip.h)
 find_library(LIBZIP_LIBRARY NAMES zip)
@@ -95,9 +95,9 @@ target_link_libraries(fileoperations-core PUBLIC Orbital::ToolkitBase Orbital::F
 add_executable(dot-filemanager-daemon daemon/main.cpp)
 target_link_libraries(dot-filemanager-daemon PRIVATE fileoperations-core)
 
-configure_file(daemon/org.dot.FileOperations.service.in org.dot.FileOperations.service @ONLY)
+configure_file(daemon/org.orbital.FileOperations.service.in org.orbital.FileOperations.service @ONLY)
 install(TARGETS dot-filemanager-daemon RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR})
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.dot.FileOperations.service
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.FileOperations.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 
 # ---------------------------------------------------------------------------
@@ -173,10 +173,10 @@ add_executable(dot-filemanager
 )
 target_link_libraries(dot-filemanager PRIVATE fm-ui)
 install(TARGETS dot-filemanager RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
-configure_file(data/org.dot.FileManager1.service.in org.dot.FileManager1.service @ONLY)
-configure_file(data/org.dot.FilePreview.service.in org.dot.FilePreview.service @ONLY)
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.dot.FileManager1.service
-              ${CMAKE_CURRENT_BINARY_DIR}/org.dot.FilePreview.service
+configure_file(data/org.orbital.FileManager1.service.in org.orbital.FileManager1.service @ONLY)
+configure_file(data/org.orbital.FilePreview.service.in org.orbital.FilePreview.service @ONLY)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.FileManager1.service
+              ${CMAKE_CURRENT_BINARY_DIR}/org.orbital.FilePreview.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 install(FILES data/60-dot-filemanager.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
 
