@@ -4,8 +4,8 @@ Dot File Manager, simple to use, beautiful, and retain the classic PC interactiv
 
 ## Dependencies
 
-File Manager is built on [orbital-toolkit](https://github.com/dot-linux/orbital-toolkit) and
-the files library of [orbital-framework](https://github.com/dot-linux/orbital-framework);
+File Manager is built on [orbital-toolkit](https://github.com/orbital-os/orbital-toolkit) and
+the files library of [orbital-framework](https://github.com/orbital-os/orbital-framework);
 install them first. The mount service needs FUSE, libssh, libsmbclient, libmtp and
 libudev, and zlib, bzip2, liblzma and LZFSE for disk images; archives need libarchive
 and libzip. GoogleTest for the tests.
